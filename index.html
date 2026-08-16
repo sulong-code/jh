@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图文页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #f5f5f5;
+            font-family: system-ui, sans-serif;
+            gap: 24px; /* 图片和文字之间的间距 */
+            padding: 20px;
+        }
+        img {
+            max-width: 90%;
+            max-height: 60vh;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px #dddddd;
+        }
+        .text-box {
+            padding: 30px 50px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px #ddd;
+            font-size: 18px;
+            color: #222;
+            line-height: 1.8;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- 方式A：本地图片（推荐，放到GitHub仓库） -->
+    <img src="test.jpg" alt="配图">
+
+    <!-- 方式B：网络图片，直接填图片网址即可 -->
+    <!-- <img src="https://xxx图片地址" alt="配图"> -->
+
+    <div class="text-box">
+        此处填写展示的文字内容
+        <br>
+        多行文本正常展示
+    </div>
+</body>
+</html>
